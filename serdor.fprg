@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="serdor"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-19 04:45:51 AM"/>
+        <attribute name="created" value="dXNlcjtERVNLVE9QLVNVQVJISDM7MjAyNi0xMS0xOTswNDoyODo1NSBBTTsyODE1"/>
+        <attribute name="edited" value="dXNlcjtERVNLVE9QLVNVQVJISDM7MjAyNi0xMS0xOTswNDo0NTo1MSBBTTsxOzI5MTg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="yuza" type="Real" array="False" size=""/>
+            <declare name="primetr" type="Real" array="False" size=""/>
+            <declare name="tomoni" type="Real" array="False" size=""/>
+            <output expression="&quot;Kvadrat tomonining uzinligi kiriting (cm):&quot;" newline="True"/>
+            <input variable="tomoni"/>
+            <assign variable="primetr" expression="4 * tomoni"/>
+            <assign variable="yuza" expression="tomoni * tomoni"/>
+            <output expression="&quot;Kvadrat primetr:&quot;&amp;primetr" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
