@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="sardorniki dema"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-05 04:39:10 AM"/>
+        <attribute name="created" value="dXNlcjtERVNLVE9QLVNVQVJISDM7MjAyNi0xMi0wNTswNDozMDowMiBBTTsyNzk2"/>
+        <attribute name="edited" value="dXNlcjtERVNLVE9QLVNVQVJISDM7MjAyNi0xMi0wNTswNDozOToxMCBBTTsxOzI5MTI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i, s" type="Integer" array="False" size=""/>
+            <output expression="&quot;n ni kiriting&quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="s" expression="0"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <assign variable="s" expression="s+(i*i)"/>
+                <output expression="&quot;yakuni yig'indi=&quot; &amp; s" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
